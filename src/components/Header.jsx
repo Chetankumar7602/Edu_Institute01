@@ -60,7 +60,7 @@ function Header() {
             <div style={{ display: "flex", flexDirection: "column", width: "100%" }}>
               <span
                 className={`logo-text ${isScrolled ? 'scrolled' : ''}`}
-                style={{ fontSize: '24px' }}
+
               >
                 Subudhendra Teertha Vidya Samaste (R)
               </span>
@@ -105,7 +105,7 @@ function Header() {
         </button>
 
         <button
-          className="mobile-menu-toggle"
+          className={`mobile-menu-toggle ${isMobileMenuOpen ? 'open' : ''}`}
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           aria-label="Toggle menu"
         >
@@ -113,6 +113,7 @@ function Header() {
           <span></span>
           <span></span>
         </button>
+
       </div>
     </header>
   );
