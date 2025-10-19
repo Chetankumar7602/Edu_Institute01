@@ -4,6 +4,8 @@
   opacity: 0;
   transform: translateY(50px);
   transition: all 0.8s ease-out;
+  /* ensure when anchored or scrolled to, the fixed header doesn't cover the top */
+  scroll-margin-top: 90px;
 }
 
 /* Dark mode impact section */
@@ -14,6 +16,15 @@ body.dark-mode .impact {
 .impact.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* If IntersectionObserver fails on some mobile browsers, force the section visible on small screens */
+@media (max-width: 768px) {
+  .impact {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+    visibility: visible !important;
+  }
 }
 
 .impact-container {
@@ -180,7 +191,8 @@ body.dark-mode .testimonial-author {
 
 .video-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  /* use a smaller min width so grid collapses cleanly on narrow screens */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 2rem;
 }
 
@@ -195,6 +207,22 @@ body.dark-mode .testimonial-author {
   align-items: center;
   padding: 2rem;
   background: transparent;
+}
+
+/* Mobile tweaks: reduce padding and ensure section fits on small screens */
+@media (max-width: 768px) {
+  .impact {
+    padding: 3rem 1rem;
+    scroll-margin-top: 120px; /* allow extra space for mobile header/menu */
+  }
+
+  .video-container {
+    padding: 1rem;
+  }
+
+  .gallery-grid img {
+    height: 160px; /* slightly smaller thumbnails on mobile */
+  }
 }
 
 /* Thumbnail preview inside video container */
