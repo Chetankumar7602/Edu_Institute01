@@ -221,7 +221,7 @@ body.dark-mode .testimonial-author {
   }
 
   .gallery-grid img {
-    height: 160px; /* slightly smaller thumbnails on mobile */
+    height: 240px; /* taller thumbnails on mobile to reveal more of the image */
   }
 }
 
