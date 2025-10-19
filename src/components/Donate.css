@@ -1,0 +1,360 @@
+.donate {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, var(--primary, #2c5f8d) 0%, var(--accent, #4CAF50) 100%);
+  color: var(--card-bg, white);
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+
+/* Dark mode donate section */
+body.dark-mode .donate {
+  background: linear-gradient(135deg, #1a3a52 0%, #2c5f8d 100%);
+  color: #e6eef8;
+}
+
+.donate.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.donate-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.donate .section-title {
+  color: var(--card-bg, white);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Dark mode section title */
+body.dark-mode .donate .section-title {
+  color: #e6eef8;
+}
+
+.donate-intro {
+  text-align: center;
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Dark mode donate intro */
+body.dark-mode .donate-intro {
+  color: rgba(230, 238, 248, 0.9);
+}
+
+.donate-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  margin-bottom: 3rem;
+}
+
+.donate-info h3 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  font-family: 'Lora', serif;
+  color: #ffffff;
+}
+
+/* Dark mode donate info heading */
+body.dark-mode .donate-info h3 {
+  color: #e6eef8;
+}
+
+.impact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.impact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 1.5rem;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.impact-item:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateX(10px);
+}
+
+/* Dark mode impact items */
+body.dark-mode .impact-item {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+body.dark-mode .impact-item:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.impact-icon {
+  font-size: 2.5rem;
+}
+
+.impact-item strong {
+  display: block;
+  font-size: 1.3rem;
+  margin-bottom: 0.25rem;
+  color: var(--accent, #ffe082);
+}
+
+.impact-item p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Dark mode impact item text */
+body.dark-mode .impact-item p {
+  color: rgba(230, 238, 248, 0.8);
+}
+
+.donate-action {
+  background: var(--card-bg, white);
+  color: var(--text, #333);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Dark mode donate action */
+body.dark-mode .donate-action {
+  background: rgba(255, 255, 255, 0.05);
+  color: #e6eef8;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.qr-section {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.qr-section h3 {
+  font-size: 1.5rem;
+  color: var(--primary, #2c5f8d);
+  margin-bottom: 1.5rem;
+  font-family: 'Lora', serif;
+}
+
+/* Dark mode QR section heading */
+body.dark-mode .qr-section h3 {
+  color: #7fb4ff;
+}
+
+.qr-code-wrapper {
+  background: var(--section-bg, #f8f9fa);
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+/* Dark mode QR wrapper */
+body.dark-mode .qr-code-wrapper {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.qr-code {
+  width: 250px;
+  height: 250px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.qr-code:hover {
+  transform: scale(1.05);
+}
+
+.qr-helper {
+  margin-top: 1rem;
+  color: var(--muted-text, #666);
+  font-size: 0.9rem;
+}
+
+/* Dark mode QR helper */
+body.dark-mode .qr-helper {
+  color: rgba(230, 238, 248, 0.7);
+}
+
+.payment-methods {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.payment-badge {
+  background: rgba(255,255,255,0.06);
+  color: var(--primary, #2c5f8d);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Dark mode payment badges */
+body.dark-mode .payment-badge {
+  background: rgba(0, 0, 0, 0.2);
+  color: #7fb4ff;
+}
+
+.donate-button {
+  width: 100%;
+  background: linear-gradient(135deg, var(--accent, #4CAF50), var(--accent-hover, #45a049));
+  color: var(--card-bg, white);
+  border: none;
+  padding: 1.2rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+  margin-bottom: 2rem;
+}
+
+.donate-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 25px rgba(76, 175, 80, 0.4);
+}
+
+/* Gateway selection modal */
+.gateway-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5000;
+}
+
+.gateway-modal-inner {
+  width: 100%;
+  max-width: 520px;
+  background: var(--card-bg, #fff);
+  color: var(--text, #222);
+  padding: 1.5rem 1.25rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.gateway-modal-inner h3 {
+  margin: 0 0 0.5rem 0;
+}
+
+.modal-note {
+  font-size: 0.95rem;
+  color: var(--muted-text, #666);
+  margin-bottom: 1rem;
+}
+
+.gateway-list { display: grid; gap: 0.6rem; margin-bottom: 1rem; }
+.gateway-option {
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.06);
+  background: linear-gradient(90deg, var(--accent, #4CAF50), var(--accent-hover, #45a049));
+  color: var(--card-bg, #fff);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.modal-actions { text-align: right; }
+.modal-close { background: transparent; border: none; color: var(--muted-text, #666); cursor: pointer; padding: 0.5rem 0.75rem; }
+
+.bank-details {
+  background: var(--section-bg, #f8f9fa);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border-left: 4px solid var(--accent, #4CAF50);
+}
+
+/* Dark mode bank details */
+body.dark-mode .bank-details {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.bank-details h4 {
+  color: var(--primary, #2c5f8d);
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+/* Dark mode bank details heading */
+body.dark-mode .bank-details h4 {
+  color: #7fb4ff;
+}
+
+.bank-info p {
+  margin: 0.5rem 0;
+  color: var(--muted-text, #555);
+  font-size: 0.95rem;
+}
+
+/* Dark mode bank info text */
+body.dark-mode .bank-info p {
+  color: rgba(230, 238, 248, 0.8);
+}
+
+.tax-benefit {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+/* Dark mode tax benefit */
+body.dark-mode .tax-benefit {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.tax-benefit p {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Dark mode tax benefit text */
+body.dark-mode .tax-benefit p {
+  color: rgba(230, 238, 248, 0.9);
+}
+
+@media (max-width: 968px) {
+  .donate-content {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .donate {
+    padding: 4rem 1.5rem;
+  }
+
+  .donate-intro {
+    font-size: 1.1rem;
+  }
+
+  .donate-action {
+    padding: 2rem;
+  }
+
+  .qr-code {
+    width: 200px;
+    height: 200px;
+  }
+}

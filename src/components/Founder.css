@@ -1,0 +1,211 @@
+.founder {
+  padding: 6rem 2rem;
+  background-color: var(--section-bg, #fff);
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+
+/* Dark mode founder section */
+body.dark-mode .founder {
+  background-color: var(--section-bg, rgba(255, 255, 255, 0.03));
+}
+
+.founder.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.founder-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.founder-content {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.founder-image-wrapper {
+  position: relative;
+}
+
+.founder-image {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  transition: all 0.5s ease;
+}
+
+.founder.visible .founder-image {
+  animation: zoomIn 1s ease-out;
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.founder-quote-box {
+  background: linear-gradient(135deg, var(--primary, #2c5f8d), var(--accent, #4CAF50));
+  color: var(--card-bg, white);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-top: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.founder-quote-box::before {
+  content: '"';
+  font-size: 4rem;
+  position: absolute;
+  top: -1rem;
+  left: 1rem;
+  opacity: 0.3;
+  font-family: 'Lora', serif;
+}
+
+.founder-quote {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  font-style: italic;
+  margin: 0;
+}
+
+.founder-bio {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.founder-name {
+  font-size: 2.2rem;
+  color: var(--primary, #2c5f8d);
+  font-family: 'Lora', serif;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.founder-title {
+  font-size: 1.2rem;
+  color: var(--accent, #4CAF50);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+/* Dark mode founder text */
+body.dark-mode .founder-name {
+  color: #7fb4ff;
+}
+
+body.dark-mode .founder-title {
+  color: #4CAF50;
+}
+
+.founder-story p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--muted-text, #555);
+  margin-bottom: 1.5rem;
+}
+
+/* Dark mode founder story */
+body.dark-mode .founder-story p {
+  color: #aab7c7;
+}
+
+.founder-achievements {
+  background: var(--section-bg, #f8f9fa);
+  padding: 2rem;
+  border-radius: 12px;
+  margin-top: 2rem;
+  border-left: 4px solid var(--accent, #4CAF50);
+}
+
+.founder-achievements h4 {
+  font-size: 1.3rem;
+  color: var(--primary, #2c5f8d);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+/* Dark mode founder achievements */
+body.dark-mode .founder-achievements {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .founder-achievements h4 {
+  color: #7fb4ff;
+}
+
+.founder-achievements ul {
+  list-style: none;
+  padding: 0;
+}
+
+.founder-achievements li {
+  font-size: 1rem;
+  color: var(--muted-text, #666);
+  margin-bottom: 0.75rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+/* Dark mode founder achievements list */
+body.dark-mode .founder-achievements li {
+  color: #aab7c7;
+}
+
+.founder-achievements li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--accent, #4CAF50);
+  font-weight: 700;
+}
+
+@media (max-width: 968px) {
+  .founder-content {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .founder-image-wrapper {
+    text-align: center;
+  }
+
+  /* On smaller screens show the image at about half the container width and center it */
+  .founder-image {
+    max-width: 50%;
+    width: 50%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .founder {
+    padding: 4rem 1.5rem;
+  }
+
+  .founder-name {
+    font-size: 1.8rem;
+  }
+
+  .founder-title {
+    font-size: 1.1rem;
+  }
+
+  .founder-story p {
+    font-size: 1rem;
+  }
+}
